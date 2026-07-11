@@ -6,7 +6,7 @@ import 'package:getx_tutorial/screen2.dart';
 class Screen1 extends StatefulWidget {
   // final String? name;
    
-   var name;
+   final String? name;
    Screen1({super.key, this.name});
   @override
   State<Screen1> createState() => Screen1State();
