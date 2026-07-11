@@ -18,6 +18,11 @@ class MyApp extends StatelessWidget {
       title: 'Flutter Demo',
       theme: ThemeData(primarySwatch: Colors.blue),
       home: const HomeScreen(),
+      getPages: [
+        GetPage(name: '/', page: ()=>HomeScreen()),
+        GetPage(name: '/screen1', page: ()=>Screen1(name:'nmait')),
+        GetPage(name: '/screen2', page: ()=>Screen2()),
+      ],
     
     );
   }
