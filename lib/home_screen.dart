@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:get/get_core/src/get_main.dart';
-import 'package:get/get_navigation/src/extension_navigation.dart' show GetNavigation;
+import 'package:get/get_navigation/src/extension_navigation.dart';
+import 'package:get/state_manager.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -12,27 +12,28 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text("Getx Tutorials")
+      appBar: AppBar(title: Text("Getx Tutorials")),
+      body:
+     Column(
+children: [
+   Container(
+        height: Get.height*0.2,
+        width: Get.width*0.8,
+        color: Colors.red,
+        child: Center(
+          child: Text("Center"),
+        ),
       ),
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Center(child: TextButton(
-            onPressed: (){
-           //   Navigator.push(context, MaterialPageRoute(builder: (context)=>Screen1()));       
-            // Get.to(Screen1(name: "Namit"));
-              Get.toNamed("/screen1",arguments: [
-                'Asif taj',
-                "My name is this "
-              ]);     }, 
-            child: Text("SCREEN 1")
-          )
-          )
-        ],
+       Container(
+        height: Get.height*0.2,
+        width: Get.width*0.8,
+        color: Colors.green,
+        child: Center(
+          child: Text("Center"),
+        ),
       ),
-    
-      );
+],
+     ) 
+    );
   }
 }
