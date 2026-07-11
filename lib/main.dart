@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
-import 'home_screen.dart';
+import 'package:getx_tutorial/home_screen.dart';
+import 'package:getx_tutorial/screen1.dart';
+import 'package:getx_tutorial/screen2.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,6 +18,7 @@ class MyApp extends StatelessWidget {
       title: 'Flutter Demo',
       theme: ThemeData(primarySwatch: Colors.blue),
       home: const HomeScreen(),
+    
     );
   }
 }

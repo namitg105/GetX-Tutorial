@@ -16,7 +16,8 @@ class _HomeScreenState extends State<HomeScreen> {
       ),),
      ),
       body: Column(
-        
+        mainAxisAlignment: MainAxisAlignment.center,
+       crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Card(
             child: ListTile(
@@ -108,8 +109,15 @@ Container(
                 snackPosition: SnackPosition.BOTTOM,
               );
             },
-          ),
-        ],
+          )
+  ,
+   Center(child: TextButton(onPressed: (){
+    // Get.to(PageFirst());
+    Get.toNamed('ScreenOne',arguments: [
+      'namit',
+      'this is my name '
+    ]);
+   },child: Text("Go to next page"),))     ],
       ),
     );
   }
